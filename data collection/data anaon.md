@@ -45,7 +45,9 @@ wc -l raw/*.jsonl #check
 ## List fields and decide what to keep:
 run `fields.py` 
 decision helper:
-(image of the diagram)
+![decision helper](IMG_4458.jpeg)
+![decision diagram](decision_diagram.png)
+
 
 ## Known.csv
 if a word could tell anything about the company or users or machine..etc put it here.
